@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { Shell } from './components/layout/Shell'
 import { Dashboard } from './features/journey/Dashboard'
 import { KanaPractice } from './features/kana/KanaPractice'
@@ -39,6 +40,7 @@ export default function App() {
     <BrowserRouter>
       <AppProvider>
         <AppRoutes />
+        <Analytics />
       </AppProvider>
     </BrowserRouter>
   )
