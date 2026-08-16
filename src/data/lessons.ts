@@ -1,0 +1,28 @@
+import type { LessonItem } from '../types'
+
+export const INITIAL_LESSONS: LessonItem[] = [
+  { id: 1, display: 'Hanasu', japanese: 'はなす', meaning: 'To speak', group: 'Speak', example: 'Watashi wa nihongo o hanasu.', exampleMeaning: 'I speak Japanese.' },
+  { id: 2, display: 'Hanashita', japanese: 'はなした', meaning: 'Spoke', group: 'Speak', example: 'Kinou tomodachi to hanashita.', exampleMeaning: 'I spoke with a friend yesterday.' },
+  { id: 3, display: 'Hanasanai', japanese: 'はなさない', meaning: 'Do not speak', group: 'Speak', example: 'Koko de hanasanai.', exampleMeaning: 'I do not speak here.' },
+  { id: 4, display: 'Taberu', japanese: 'たべる', meaning: 'To eat', group: 'Eat', example: 'Mainichi asagohan o taberu.', exampleMeaning: 'I eat breakfast every day.' },
+  { id: 5, display: 'Tabeta', japanese: 'たべた', meaning: 'Ate', group: 'Eat', example: 'Kinou raamen o tabeta.', exampleMeaning: 'I ate ramen yesterday.' },
+  { id: 6, display: 'Tabetai', japanese: 'たべたい', meaning: 'Want to eat', group: 'Eat', example: 'Sushi ga tabetai.', exampleMeaning: 'I want to eat sushi.' },
+  { id: 7, display: 'Nomu', japanese: 'のむ', meaning: 'To drink', group: 'Drink', example: 'Kohi o nomu.', exampleMeaning: 'I drink coffee.' },
+  { id: 8, display: 'Nonda', japanese: 'のんだ', meaning: 'Drank', group: 'Drink', example: 'Kinou mizu o nonda.', exampleMeaning: 'I drank water yesterday.' },
+  { id: 9, display: 'Nomimasu', japanese: 'のみます', meaning: 'Drink (polite)', group: 'Drink', example: 'Maiasa mizu o nomimasu.', exampleMeaning: 'I drink water every morning.' },
+  { id: 10, display: 'Iku', japanese: 'いく', meaning: 'To go', group: 'Go', example: 'Gakkou e iku.', exampleMeaning: 'I go to school.' },
+  { id: 11, display: 'Itta', japanese: 'いった', meaning: 'Went', group: 'Go', example: 'Senshuu Toukyou e itta.', exampleMeaning: 'I went to Tokyo last week.' },
+  { id: 12, display: 'Ikanai', japanese: 'いかない', meaning: 'Do not go', group: 'Go', example: 'Ashita wa ikanai.', exampleMeaning: 'I am not going tomorrow.' },
+  { id: 13, display: 'Kuru', japanese: 'くる', meaning: 'To come', group: 'Come', example: 'Kare wa sugu kuru.', exampleMeaning: 'He will come soon.' },
+  { id: 14, display: 'Kita', japanese: 'きた', meaning: 'Came', group: 'Come', example: 'Tomodachi ga uchi ni kita.', exampleMeaning: 'A friend came to my house.' },
+  { id: 15, display: 'Konai', japanese: 'こない', meaning: 'Do not come', group: 'Come', example: 'Bus ga konai.', exampleMeaning: 'The bus is not coming.' },
+  { id: 16, display: 'Miru', japanese: 'みる', meaning: 'To see', group: 'See', example: 'Terebi o miru.', exampleMeaning: 'I watch television.' },
+  { id: 17, display: 'Mita', japanese: 'みた', meaning: 'Saw', group: 'See', example: 'Omoshiroi eiga o mita.', exampleMeaning: 'I saw an interesting film.' },
+  { id: 18, display: 'Mite', japanese: 'みて', meaning: 'Look', group: 'See', example: 'Kore o mite kudasai.', exampleMeaning: 'Please look at this.' },
+  { id: 19, display: 'Suru', japanese: 'する', meaning: 'To do', group: 'Do', example: 'Shukudai o suru.', exampleMeaning: 'I do homework.' },
+  { id: 20, display: 'Shita', japanese: 'した', meaning: 'Did', group: 'Do', example: 'Shigoto o shita.', exampleMeaning: 'I did the work.' },
+  { id: 21, display: 'Shinai', japanese: 'しない', meaning: 'Do not do', group: 'Do', example: 'Muri o shinai de.', exampleMeaning: 'Do not overdo it.' },
+  { id: 22, display: 'Kaku', japanese: 'かく', meaning: 'To write', group: 'Write', example: 'Kanji o kaku.', exampleMeaning: 'I write kanji.' },
+  { id: 23, display: 'Yomu', japanese: 'よむ', meaning: 'To read', group: 'Read', example: 'Hon o yomu.', exampleMeaning: 'I read books.' },
+  { id: 24, display: 'Yonda', japanese: 'よんだ', meaning: 'Read (past)', group: 'Read', example: 'Ano hon o yonda.', exampleMeaning: 'I read that book.' },
+]
